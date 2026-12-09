@@ -1,0 +1,145 @@
+{
+  "title": "回执闭环：一次派活怎么被机检",
+  "canvas": {
+    "width": 1240,
+    "height": 760
+  },
+  "style": {
+    "font_family": "Microsoft YaHei, Segoe UI, sans-serif",
+    "font_size": 15,
+    "bg_color": "#fbfbfb",
+    "palette": [
+      "#2f6fb3",
+      "#c0392b",
+      "#2e8b57",
+      "#d68910",
+      "#7d3c98",
+      "#555555"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "lead",
+      "label": "派活方（主台）",
+      "sublabel": "定靶 · 生成 canary · 登记 task_id + files",
+      "x": 620,
+      "y": 90,
+      "width": 340,
+      "height": 80,
+      "shape": "rounded",
+      "fill": "#fdf3e0",
+      "stroke": "#d68910"
+    },
+    {
+      "id": "work",
+      "label": "施工席（L1，单层）",
+      "sublabel": "改码 · 留证人输出 · 禁止再向下派",
+      "x": 620,
+      "y": 210,
+      "width": 340,
+      "height": 80,
+      "shape": "rounded",
+      "fill": "#eaf2fb",
+      "stroke": "#2f6fb3"
+    },
+    {
+      "id": "audit",
+      "label": "审计席（L2，异构只读）",
+      "sublabel": "材料内联 → 回执 JSON + raw 原文",
+      "x": 620,
+      "y": 330,
+      "width": 340,
+      "height": 80,
+      "shape": "rounded",
+      "fill": "#fdeeec",
+      "stroke": "#c0392b"
+    },
+    {
+      "id": "verify",
+      "label": "verify_receipt.mjs",
+      "sublabel": "七必填 · 指纹 · raw 同键 · 抽样 · 重放",
+      "x": 620,
+      "y": 465,
+      "width": 380,
+      "height": 90,
+      "shape": "rounded",
+      "fill": "#f4f6f8",
+      "stroke": "#555555"
+    },
+    {
+      "id": "rollback",
+      "label": "回炉",
+      "sublabel": "next_plan 5 键 → 回施工席",
+      "x": 200,
+      "y": 330,
+      "width": 260,
+      "height": 90,
+      "shape": "rounded",
+      "fill": "#fdeeec",
+      "stroke": "#c0392b"
+    },
+    {
+      "id": "accept",
+      "label": "入账（单写者）",
+      "sublabel": "只有 rc === 0 才放行",
+      "x": 620,
+      "y": 640,
+      "width": 280,
+      "height": 90,
+      "shape": "rounded",
+      "fill": "#eaf7ef",
+      "stroke": "#2e8b57"
+    }
+  ],
+  "edges": [
+    {
+      "from": "lead",
+      "to": "work",
+      "label": "派工单",
+      "style": "solid",
+      "color": "#d68910",
+      "arrow": true
+    },
+    {
+      "from": "work",
+      "to": "audit",
+      "label": "初案 + 证人",
+      "style": "solid",
+      "color": "#2f6fb3",
+      "arrow": true
+    },
+    {
+      "from": "audit",
+      "to": "verify",
+      "label": "回执 + raw",
+      "style": "solid",
+      "color": "#c0392b",
+      "arrow": true
+    },
+    {
+      "from": "verify",
+      "to": "accept",
+      "label": "rc === 0 放行",
+      "style": "solid",
+      "color": "#2e8b57",
+      "arrow": true
+    },
+    {
+      "from": "verify",
+      "to": "rollback",
+      "label": "rc = 3 / 4 拒绝",
+      "style": "solid",
+      "color": "#c0392b",
+      "arrow": true
+    },
+    {
+      "from": "rollback",
+      "to": "work",
+      "label": "回炉重做",
+      "style": "dashed",
+      "color": "#c0392b",
+      "arrow": true
+    }
+  ],
+  "labels": []
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <rect width="1240" height="760" fill="#fbfbfb"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2f6fb3"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2e8b57"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#d68910"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#7d3c98"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+  </defs>
+  <path d="M 620.0,130.0 L 620.0,170.0" stroke="#d68910" stroke-width="2" fill="none" marker-end="url(#arrow-c3)"/>
+  <rect x="598.0" y="132.0" width="44.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="620.0" y="144.0" font-size="12" fill="#777777" text-anchor="middle">派工单</text>
+  <path d="M 620.0,250.0 L 620.0,290.0" stroke="#2f6fb3" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <rect x="581.2" y="252.0" width="77.6" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="620.0" y="264.0" font-size="12" fill="#777777" text-anchor="middle">初案 + 证人</text>
+  <path d="M 620.0,370.0 L 620.0,420.0" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#arrow-c1)"/>
+  <rect x="582.4" y="377.0" width="75.2" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="620.0" y="389.0" font-size="12" fill="#777777" text-anchor="middle">回执 + raw</text>
+  <path d="M 620.0,510.0 L 620.0,595.0" stroke="#2e8b57" stroke-width="2" fill="none" marker-end="url(#arrow-c2)"/>
+  <rect x="571.6" y="534.5" width="96.8" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="620.0" y="546.5" font-size="12" fill="#777777" text-anchor="middle">rc === 0 放行</text>
+  <path d="M 480.0,420.0 L 330.0,371.8" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#arrow-c1)"/>
+  <rect x="349.4" y="377.9" width="111.2" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="405.0" y="389.9" font-size="12" fill="#777777" text-anchor="middle">rc = 3 / 4 拒绝</text>
+  <path d="M 330.0,292.9 L 480.0,250.0" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#arrow-c1)" stroke-dasharray="8,4"/>
+  <rect x="377.0" y="253.4" width="56.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="405.0" y="265.4" font-size="12" fill="#777777" text-anchor="middle">回炉重做</text>
+  <rect x="450.0" y="50.0" width="340.0" height="80.0" fill="#fdf3e0" stroke="#d68910" stroke-width="2" rx="8"/>
+  <text x="620.0" y="86.8" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">派活方（主台）</text>
+  <text x="620.0" y="103.8" font-size="12" fill="#888888" text-anchor="middle">定靶 · 生成 canary · 登记 task_id + files</text>
+  <rect x="450.0" y="170.0" width="340.0" height="80.0" fill="#eaf2fb" stroke="#2f6fb3" stroke-width="2" rx="8"/>
+  <text x="620.0" y="206.8" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">施工席（L1，单层）</text>
+  <text x="620.0" y="223.8" font-size="12" fill="#888888" text-anchor="middle">改码 · 留证人输出 · 禁止再向下派</text>
+  <rect x="450.0" y="290.0" width="340.0" height="80.0" fill="#fdeeec" stroke="#c0392b" stroke-width="2" rx="8"/>
+  <text x="620.0" y="326.8" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">审计席（L2，异构只读）</text>
+  <text x="620.0" y="343.8" font-size="12" fill="#888888" text-anchor="middle">材料内联 → 回执 JSON + raw 原文</text>
+  <rect x="430.0" y="420.0" width="380.0" height="90.0" fill="#f4f6f8" stroke="#555555" stroke-width="2" rx="8"/>
+  <text x="620.0" y="461.8" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">verify_receipt.mjs</text>
+  <text x="620.0" y="478.8" font-size="12" fill="#888888" text-anchor="middle">七必填 · 指纹 · raw 同键 · 抽样 · 重放</text>
+  <rect x="70.0" y="285.0" width="260.0" height="90.0" fill="#fdeeec" stroke="#c0392b" stroke-width="2" rx="8"/>
+  <text x="200.0" y="326.8" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">回炉</text>
+  <text x="200.0" y="343.8" font-size="12" fill="#888888" text-anchor="middle">next_plan 5 键 → 回施工席</text>
+  <rect x="480.0" y="595.0" width="280.0" height="90.0" fill="#eaf7ef" stroke="#2e8b57" stroke-width="2" rx="8"/>
+  <text x="620.0" y="636.8" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">入账（单写者）</text>
+  <text x="620.0" y="653.8" font-size="12" fill="#888888" text-anchor="middle">只有 rc === 0 才放行</text>
+</svg>

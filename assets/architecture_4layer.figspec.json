@@ -1,0 +1,238 @@
+{
+  "title": "Multi-model orchestration · 4-layer topology v3（角色名版）",
+  "canvas": {
+    "width": 1240,
+    "height": 780
+  },
+  "style": {
+    "font_family": "Microsoft YaHei, Segoe UI, sans-serif",
+    "font_size": 15,
+    "bg_color": "#fbfbfb",
+    "palette": [
+      "#2f6fb3",
+      "#c0392b",
+      "#2e8b57",
+      "#d68910",
+      "#7d3c98",
+      "#555555"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "lead",
+      "label": "方向层\n定方向 · 拆模块 · 派活",
+      "sublabel": "L4 方向",
+      "x": 300,
+      "y": 112,
+      "width": 306,
+      "height": 84,
+      "shape": "rounded",
+      "fill": "#eaf2fb",
+      "stroke": "#2f6fb3"
+    },
+    {
+      "id": "contract",
+      "label": "契约层（只读）\n红道契约 · ≤50 行终审",
+      "sublabel": "L4 契约",
+      "x": 940,
+      "y": 112,
+      "width": 306,
+      "height": 84,
+      "shape": "rounded",
+      "fill": "#fdeeec",
+      "stroke": "#c0392b"
+    },
+    {
+      "id": "hub",
+      "label": "主台（小工头）\n组织探查 · 转呈 · 单写入账",
+      "sublabel": "L3 主台 · 单写者",
+      "x": 300,
+      "y": 380,
+      "width": 320,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#fdf3e0",
+      "stroke": "#d68910"
+    },
+    {
+      "id": "audit",
+      "label": "审计席（异构只读）\nAUDIT_STRICT · KNOWLEDGE · NUMERIC",
+      "sublabel": "L2 异构审计 / 中级方案",
+      "x": 940,
+      "y": 380,
+      "width": 330,
+      "height": 88,
+      "shape": "rounded",
+      "fill": "#fdf3e0",
+      "stroke": "#d68910"
+    },
+    {
+      "id": "front",
+      "label": "一线施工层（单层）\nCODE_PRIMARY · WEBDEV · MATH",
+      "sublabel": "L1 探查 · 写码 · 机械证人 · 自修 ≤2 轮",
+      "x": 610,
+      "y": 660,
+      "width": 660,
+      "height": 86,
+      "shape": "rounded",
+      "fill": "#eaf6ee",
+      "stroke": "#2e8b57"
+    },
+    {
+      "id": "receipt",
+      "label": "回执 JSON\n7 必填 + sha256 指纹",
+      "x": 610,
+      "y": 520,
+      "width": 210,
+      "height": 58,
+      "shape": "rect",
+      "fill": "#eef7f0",
+      "stroke": "#2e8b57",
+      "font_size": 13
+    },
+    {
+      "id": "nextplan",
+      "label": "next_plan\n5 键 · witness_argv",
+      "x": 1030,
+      "y": 580,
+      "width": 200,
+      "height": 56,
+      "shape": "rect",
+      "fill": "#fdf4e6",
+      "stroke": "#d68910",
+      "font_size": 13
+    }
+  ],
+  "edges": [
+    {
+      "from": "lead",
+      "to": "hub",
+      "style": "solid",
+      "color": "#2f6fb3"
+    },
+    {
+      "from": "hub",
+      "to": "lead",
+      "label": "熔断升级",
+      "style": "dashed",
+      "color": "#c0392b",
+      "curve": true
+    },
+    {
+      "from": "lead",
+      "to": "contract",
+      "label": "定靶 / 协同",
+      "style": "solid",
+      "color": "#555555"
+    },
+    {
+      "from": "hub",
+      "to": "contract",
+      "label": "红道 ≤50 行包",
+      "style": "dashed",
+      "color": "#c0392b"
+    },
+    {
+      "from": "hub",
+      "to": "audit",
+      "label": "① 送审（diff + 证人）",
+      "style": "solid",
+      "color": "#555555"
+    },
+    {
+      "from": "audit",
+      "to": "receipt",
+      "style": "dashed",
+      "color": "#2e8b57"
+    },
+    {
+      "from": "receipt",
+      "to": "hub",
+      "style": "solid",
+      "color": "#2e8b57"
+    },
+    {
+      "from": "hub",
+      "to": "front",
+      "label": "③ 派工单",
+      "style": "solid",
+      "color": "#2f6fb3"
+    },
+    {
+      "from": "front",
+      "to": "audit",
+      "label": "④ 初案 + 证人",
+      "style": "solid",
+      "color": "#2e8b57"
+    },
+    {
+      "from": "audit",
+      "to": "nextplan",
+      "style": "dotted",
+      "color": "#d68910"
+    },
+    {
+      "from": "nextplan",
+      "to": "front",
+      "style": "dotted",
+      "color": "#d68910"
+    }
+  ],
+  "groups": [
+    {
+      "id": "l4",
+      "label": "L4 顶层大工头",
+      "node_ids": [
+        "lead",
+        "contract"
+      ],
+      "fill": "#f2f5f9",
+      "stroke": "#b8c4d2"
+    },
+    {
+      "id": "l3",
+      "label": "L3 小工头",
+      "node_ids": [
+        "hub"
+      ],
+      "fill": "#fdf8ef",
+      "stroke": "#e2cba4"
+    },
+    {
+      "id": "l2",
+      "label": "L2 异构审计",
+      "node_ids": [
+        "audit"
+      ],
+      "fill": "#fdf8ef",
+      "stroke": "#e2cba4"
+    },
+    {
+      "id": "l1",
+      "label": "L1 一线探查与施工（消耗临期积分）",
+      "node_ids": [
+        "front"
+      ],
+      "fill": "#f2f8f4",
+      "stroke": "#bcdcc7"
+    }
+  ],
+  "labels": [
+    {
+      "text": "上层可派主台或直派一线 · 下层只向上一层回报 · 禁套娃",
+      "x": 620,
+      "y": 730,
+      "font_size": 13,
+      "color": "#666666",
+      "anchor": "middle"
+    },
+    {
+      "text": "绿 = 可逆直收 · 黄 = 多模块 / 有暗坑 · 红 = 核心底座 / 台账 / 凭据 / 对外发布",
+      "x": 620,
+      "y": 752,
+      "font_size": 13,
+      "color": "#666666",
+      "anchor": "middle"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# 本地私有配置，不进仓
+providers.yaml
+*.local.yaml
+.env
+node_modules/
+
+# 通道运行期目录（跑 dispatch_cn.mjs 时由 CLI 自己在 cwd 生成）
+.codeartsdoer/
+.security/
+.qoder*/
+.codebuddy/
+
+# 审查产物
+raw/
+reviews/
+_audit_pack*.txt
+_raw_*.txt
+.receipt-ledger.json
+tests/_tmp/
+tmp/
+.DS_Store
+Thumbs.db

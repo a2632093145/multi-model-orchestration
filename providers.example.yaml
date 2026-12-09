@@ -1,0 +1,58 @@
+# providers.example.yaml — 通道与模型名册模板
+#
+# 本仓不附任何真实模型名册。把 <...> 换成你自己订阅的通道与模型 ID，
+# 复制成 providers.yaml 后使用（providers.yaml 已在 .gitignore 里，别提交）。
+#
+# 档位：abundant（充裕/临期优先） > normal > low（紧张/仅尖刀） > exhausted（耗尽/跳过）
+# expires_at 到期后不再硬优先，按 post_expiry_tier 重新评估。
+
+updated_at: "<YYYY-MM-DD>"
+
+providers:
+  channel-a:                       # 通道 A：CLI 型（自带 run/config 命令）
+    display_name: "通道 A"
+    command: "channel-a.cmd"       # 按本机安装改；脚本会用 HOME 推导默认位置
+    status: active
+    quota_tier: abundant
+    expires_at: "<YYYY-MM-DD>"     # 无到期压力写 null
+    post_expiry_tier: normal
+    quota_check_cmd: "channel-a.cmd stats"
+    headless_notes:
+      - "必须关闭 stdin，否则非 TTY 下挂起"
+      - "cmd 包装层会把多行 prompt 截断到第一行 → prompt 压成单行"
+      - "退出码不可信：模型不存在 / 沙箱拦截 / API 错误都可能 rc=0"
+      - "工作目录须先信任（settings 里的 trustedFolders），否则子命令秒失败"
+    models:
+      - "<MODEL_ID_CODE_PRIMARY>"
+
+  channel-b:                       # 通道 B：单 JSON 输出型
+    display_name: "通道 B"
+    command: "channel-b.cmd"
+    status: active
+    quota_tier: normal
+    expires_at: null
+    post_expiry_tier: normal
+    quota_check_cmd: "channel-b.cmd status"
+    headless_notes:
+      - "未知模型名会静默降级为 auto 且 rc=0 → 派活前先 --list-models 对齐"
+      - "只读用 permission-mode plan；-p 默认可执行 shell"
+      - "输出是单 JSON（result/duration_ms/total_credits），不是 NDJSON"
+    models:
+      - "<MODEL_ID_WEBDEV>"
+      - "<MODEL_ID_NUMERIC>"
+
+  channel-c:                       # 通道 C：事件流型
+    display_name: "通道 C"
+    command: "channel-c.cmd"
+    status: active
+    quota_tier: normal
+    expires_at: null
+    post_expiry_tier: normal
+    quota_check_cmd: "channel-c.cmd --version"
+    headless_notes:
+      - "必须显式调 .cmd，避开 .ps1 签名拦截"
+      - "严禁传 --tools \"\"（Windows CMD 会吞空串并吃掉后续参数）"
+      - "headless 必须加 -y，否则挂起；只读用 permission-mode plan"
+      - "无 attachment 通道：长材料写盘 + 短指令"
+    models:
+      - "<MODEL_ID_AUDIT_CHEAP>"

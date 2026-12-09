@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 780" width="1240" height="780" font-family="Microsoft YaHei, Segoe UI, sans-serif">
+  <rect width="1240" height="780" fill="#fbfbfb"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2f6fb3"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#c0392b"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2e8b57"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#d68910"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#7d3c98"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+  </defs>
+  <rect x="127.0" y="50.0" width="986.0" height="124.0" fill="#f2f5f9" stroke="#b8c4d2" stroke-width="1" rx="8"/>
+  <text x="135.0" y="66.0" font-size="13" fill="#999999" font-weight="bold">L4 顶层大工头</text>
+  <rect x="120.0" y="316.0" width="360.0" height="128.0" fill="#fdf8ef" stroke="#e2cba4" stroke-width="1" rx="8"/>
+  <text x="128.0" y="332.0" font-size="13" fill="#999999" font-weight="bold">L3 小工头</text>
+  <rect x="755.0" y="316.0" width="370.0" height="128.0" fill="#fdf8ef" stroke="#e2cba4" stroke-width="1" rx="8"/>
+  <text x="763.0" y="332.0" font-size="13" fill="#999999" font-weight="bold">L2 异构审计</text>
+  <rect x="260.0" y="597.0" width="700.0" height="126.0" fill="#f2f8f4" stroke="#bcdcc7" stroke-width="1" rx="8"/>
+  <text x="268.0" y="613.0" font-size="13" fill="#999999" font-weight="bold">L1 一线探查与施工（消耗临期积分）</text>
+  <path d="M 300.0,154.0 L 300.0,336.0" stroke="#2f6fb3" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <path d="M 300.0,336.0 Q 330.0,245.0 300.0,154.0" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#arrow-c1)" stroke-dasharray="8,4"/>
+  <rect x="287.0" y="227.0" width="56.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="315.0" y="239.0" font-size="12" fill="#777777" text-anchor="middle">熔断升级</text>
+  <path d="M 453.0,112.0 L 787.0,112.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-c5)"/>
+  <rect x="581.2" y="94.0" width="77.6" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="620.0" y="106.0" font-size="12" fill="#777777" text-anchor="middle">定靶 / 协同</text>
+  <path d="M 405.1,336.0 L 839.7,154.0" stroke="#c0392b" stroke-width="2" fill="none" marker-end="url(#arrow-c1)" stroke-dasharray="8,4"/>
+  <rect x="576.4" y="227.0" width="92.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="622.4" y="239.0" font-size="12" fill="#777777" text-anchor="middle">红道 ≤50 行包</text>
+  <path d="M 460.0,380.0 L 775.0,380.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-c5)"/>
+  <rect x="545.1" y="362.0" width="144.8" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="617.5" y="374.0" font-size="12" fill="#777777" text-anchor="middle">① 送审（diff + 证人）</text>
+  <path d="M 836.3,424.0 L 678.4,491.0" stroke="#2e8b57" stroke-width="2" fill="none" marker-end="url(#arrow-c2)" stroke-dasharray="8,4"/>
+  <path d="M 545.8,491.0 L 397.4,424.0" stroke="#2e8b57" stroke-width="2" fill="none" marker-end="url(#arrow-c2)"/>
+  <path d="M 348.7,424.0 L 562.4,617.0" stroke="#2f6fb3" stroke-width="2" fill="none" marker-end="url(#arrow-c0)"/>
+  <rect x="426.4" y="502.5" width="58.4" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="455.6" y="514.5" font-size="12" fill="#777777" text-anchor="middle">③ 派工单</text>
+  <path d="M 660.7,617.0 L 888.1,424.0" stroke="#2e8b57" stroke-width="2" fill="none" marker-end="url(#arrow-c2)"/>
+  <rect x="728.4" y="502.5" width="92.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="774.4" y="514.5" font-size="12" fill="#777777" text-anchor="middle">④ 初案 + 证人</text>
+  <path d="M 959.8,424.0 L 1017.4,552.0" stroke="#d68910" stroke-width="2" fill="none" marker-end="url(#arrow-c3)" stroke-dasharray="3,3"/>
+  <path d="M 930.0,599.0 L 835.8,617.0" stroke="#d68910" stroke-width="2" fill="none" marker-end="url(#arrow-c3)" stroke-dasharray="3,3"/>
+  <rect x="147.0" y="70.0" width="306.0" height="84.0" fill="#eaf2fb" stroke="#2f6fb3" stroke-width="2" rx="8"/>
+  <text x="300.0" y="100.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">方向层</text>
+  <text x="300.0" y="117.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">定方向 · 拆模块 · 派活</text>
+  <text x="300.0" y="134.2" font-size="12" fill="#888888" text-anchor="middle">L4 方向</text>
+  <rect x="787.0" y="70.0" width="306.0" height="84.0" fill="#fdeeec" stroke="#c0392b" stroke-width="2" rx="8"/>
+  <text x="940.0" y="100.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">契约层（只读）</text>
+  <text x="940.0" y="117.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">红道契约 · ≤50 行终审</text>
+  <text x="940.0" y="134.2" font-size="12" fill="#888888" text-anchor="middle">L4 契约</text>
+  <rect x="140.0" y="336.0" width="320.0" height="88.0" fill="#fdf3e0" stroke="#d68910" stroke-width="2" rx="8"/>
+  <text x="300.0" y="368.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">主台（小工头）</text>
+  <text x="300.0" y="385.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">组织探查 · 转呈 · 单写入账</text>
+  <text x="300.0" y="402.2" font-size="12" fill="#888888" text-anchor="middle">L3 主台 · 单写者</text>
+  <rect x="775.0" y="336.0" width="330.0" height="88.0" fill="#fdf3e0" stroke="#d68910" stroke-width="2" rx="8"/>
+  <text x="940.0" y="368.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">审计席（异构只读）</text>
+  <text x="940.0" y="385.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">AUDIT_STRICT · KNOWLEDGE · NUMERIC</text>
+  <text x="940.0" y="402.2" font-size="12" fill="#888888" text-anchor="middle">L2 异构审计 / 中级方案</text>
+  <rect x="280.0" y="617.0" width="660.0" height="86.0" fill="#eaf6ee" stroke="#2e8b57" stroke-width="2" rx="8"/>
+  <text x="610.0" y="648.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">一线施工层（单层）</text>
+  <text x="610.0" y="665.2" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">CODE_PRIMARY · WEBDEV · MATH</text>
+  <text x="610.0" y="682.2" font-size="12" fill="#888888" text-anchor="middle">L1 探查 · 写码 · 机械证人 · 自修 ≤2 轮</text>
+  <rect x="505.0" y="491.0" width="210.0" height="58.0" fill="#eef7f0" stroke="#2e8b57" stroke-width="2" rx="0"/>
+  <text x="610.0" y="517.0" font-size="13" fill="#333333" text-anchor="middle" font-weight="bold">回执 JSON</text>
+  <text x="610.0" y="532.0" font-size="13" fill="#333333" text-anchor="middle" font-weight="bold">7 必填 + sha256 指纹</text>
+  <rect x="930.0" y="552.0" width="200.0" height="56.0" fill="#fdf4e6" stroke="#d68910" stroke-width="2" rx="0"/>
+  <text x="1030.0" y="577.0" font-size="13" fill="#333333" text-anchor="middle" font-weight="bold">next_plan</text>
+  <text x="1030.0" y="592.0" font-size="13" fill="#333333" text-anchor="middle" font-weight="bold">5 键 · witness_argv</text>
+  <text x="620.0" y="730.0" font-size="13" fill="#666666" text-anchor="middle">上层可派主台或直派一线 · 下层只向上一层回报 · 禁套娃</text>
+  <text x="620.0" y="752.0" font-size="13" fill="#666666" text-anchor="middle">绿 = 可逆直收 · 黄 = 多模块 / 有暗坑 · 红 = 核心底座 / 台账 / 凭据 / 对外发布</text>
+</svg>
